@@ -8,7 +8,7 @@ export const profile = {
   email: "abdallahmilhim02@gmail.com",
   phone: "+965 9417 4686",
   whatsapp: "96594174686", // digits only, international format
-  linkedin: "", // add profile URL to show it in the contact modal and vCard
+  linkedin: "https://www.linkedin.com/in/abdallah-milhim",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://executive-portfolio-lac.vercel.app",
 } as const;
 
