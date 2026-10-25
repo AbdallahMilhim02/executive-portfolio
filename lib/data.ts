@@ -16,7 +16,7 @@ export const capabilities = [
     title: "Clinical Distribution & Surgical Support",
     summary: "Operating-room coordination and the full case lifecycle for custom implants.",
     items: [
-      { skill: "Complex surgical case support", evidence: "Handled about 20 custom implant cases (subperiosteal, 3D mesh, pterygoid, zygomatic) with supplier planning and surgical support." },
+      { skill: "Complex surgical case support", evidence: "Supported 15+ CMF and reconstructive surgeries and handled about 20 custom implant cases: subperiosteal, 3D mesh, pterygoid, zygomatic." },
       { skill: "OR planning and readiness", evidence: "Prepared surgical overviews covering screw sizing, fixation plans and placement guidance, and ensured full material readiness." },
       { skill: "Case lifecycle management", evidence: "Digital planning coordination, OT scheduling, inventory, order pad development and post-operative follow-up." },
       { skill: "Clinical education", evidence: "Built product presentations and case galleries; trained 50+ hospital staff on AI MRI software." },
@@ -41,7 +41,7 @@ export const milestones = [
     title: "Sales & Marketing Specialist (Product Specialist)",
     org: "New Osler, Hawally, Kuwait",
     detail:
-      "Custom implant commercialization in complex CMF and reconstructive surgery. Handled about 20 custom implant cases across the BTK, CPMH and Avinent portfolios, engaged six surgical specialties, and managed each case from planning to follow-up.",
+      "Custom implant commercialization in complex CMF and reconstructive surgery. Supported 15+ surgeries and handled about 20 custom implant cases across the BTK, CPMH and Avinent portfolios, engaged six surgical specialties, and managed each case from planning to follow-up.",
     tags: ["Custom Implants", "Operating Room", "Surgeon Relations"],
   },
   {

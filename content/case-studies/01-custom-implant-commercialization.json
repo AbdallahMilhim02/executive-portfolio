@@ -21,9 +21,9 @@
     { "title": "Build the systems", "detail": "Created order-form templates, a stock tracking system, a case status board, and a digital and hard-copy case library; then trained the successor and transferred about 25 organised archive folders." }
   ],
   "impact": [
+    { "value": "15+", "label": "Complex CMF and reconstructive surgeries supported" },
     { "value": "~20", "label": "BTK custom implant cases handled" },
     { "value": "3", "label": "Product portfolios managed: BTK, CPMH, Avinent" },
-    { "value": "6", "label": "Specialties engaged across government and private sectors" },
     { "value": "25", "label": "Archive folders and tracking tools transferred in a full handover" }
   ],
   "impactNarrative": "Source: formal handover report, New Osler, February 2026. Case progression always depended on independent clinical and financial decisions, so outcomes are reported as cases handled, not guaranteed orders.",

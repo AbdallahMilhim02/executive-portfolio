@@ -10,7 +10,7 @@ I turn technical depth into hospital adoption.
 
 At Life Quality Medicine I introduced AI-based MRI software to every hospital and clinic in Kuwait, installed it in 6 government hospitals, secured a private hospital contract, and trained 50+ staff. Scan times fell 30% and image quality rose 20%.
 
-At New Osler I handled about 20 custom implant cases (BTK, CPMH, Avinent) and engaged OMFS, Periodontics, Prosthodontics, ENT, Plastic Surgery and Head & Neck, managing each case from digital planning to post-operative follow-up.
+At New Osler I supported 15+ complex CMF and reconstructive surgeries, handled about 20 custom implant cases (BTK, CPMH, Avinent), and engaged OMFS, Periodontics, Prosthodontics, ENT, Plastic Surgery and Head & Neck, managing each case from digital planning to post-operative follow-up.
 
 I am a biomedical engineer (Jordan University of Science and Technology, GPA 3.57) who also builds the tools that make a sales team faster: Python, C#, .NET, Azure and Notion-based hospital pipelines.
 
