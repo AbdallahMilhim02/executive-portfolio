@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useContact } from "./ContactProvider";
 import { profile } from "@/lib/profile";
+import { Monogram } from "./Monogram";
 
 const links = [
   { href: "/#capabilities", label: "Capabilities" },
@@ -16,7 +17,10 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-zinc-200/70 bg-white/80 backdrop-blur dark:border-zinc-800/70 dark:bg-zinc-950/80">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-5">
-        <Link href="/" className="font-serif text-lg tracking-tight">{profile.name}</Link>
+        <Link href="/" className="flex items-center gap-2.5 font-serif text-lg tracking-tight">
+          <Monogram />
+          {profile.name}
+        </Link>
         <nav className="flex items-center gap-1 text-sm">
           {links.map((l) => (
             <Link key={l.href} href={l.href} className="hidden rounded-md px-3 py-1.5 text-zinc-600 transition hover:text-zinc-950 sm:block dark:text-zinc-400 dark:hover:text-white">
