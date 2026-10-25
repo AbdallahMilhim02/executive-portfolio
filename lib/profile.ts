@@ -9,7 +9,7 @@ export const profile = {
   phone: "+965 9417 4686",
   whatsapp: "96594174686", // digits only, international format
   linkedin: "", // add profile URL to show it in the contact modal and vCard
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://executive-portfolio-lac.vercel.app",
 } as const;
 
 export const contactItems = [
