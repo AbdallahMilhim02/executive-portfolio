@@ -9,7 +9,7 @@ export const profile = {
   phone: "+965 9417 4686",
   whatsapp: "96594174686", // digits only, international format
   linkedin: "https://www.linkedin.com/in/abdallah-milhim",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://executive-portfolio-lac.vercel.app",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://abdallah-milhim.vercel.app",
 } as const;
 
 export const contactItems = [

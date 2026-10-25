@@ -16,10 +16,10 @@ I am a biomedical engineer (Jordan University of Science and Technology, GPA 3.5
 
 Looking for: business development, product specialist or application roles in medical technology, or technical-commercial roles in oil & gas, across the GCC.
 
-Portfolio: https://executive-portfolio-lac.vercel.app
+Portfolio: https://abdallah-milhim.vercel.app
 
 ## Featured section (pin in this order)
-1. Portfolio link: https://executive-portfolio-lac.vercel.app
+1. Portfolio link: https://abdallah-milhim.vercel.app
 2. Case study: National Rollout of AI-Based MRI Software
 3. Case study: Regional Commercialization of Custom Implant Solutions
 4. CV (PDF)
