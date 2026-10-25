@@ -6,6 +6,7 @@ import { NowBuilding } from "@/components/NowBuilding";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/Reveal";
+import { showNowSection } from "@/lib/data";
 import { getAllCaseStudies } from "@/lib/case-studies";
 import { getOptionalAssets } from "@/lib/assets";
 
@@ -29,7 +30,7 @@ export default function HomePage() {
         </Link>
       </section>
       <CapabilitiesMatrix />
-      <NowBuilding />
+      {showNowSection && <NowBuilding />}
       <Timeline />
     </>
   );

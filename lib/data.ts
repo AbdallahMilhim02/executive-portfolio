@@ -92,3 +92,6 @@ export const projects = [
     tags: ["Python", "Notion", "Sales systems"],
   },
 ] as const;
+
+// Set to true to show the "Currently Working On" section and its nav link.
+export const showNowSection = false;

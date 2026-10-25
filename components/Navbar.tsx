@@ -4,13 +4,15 @@ import Link from "next/link";
 import { useContact } from "./ContactProvider";
 import { profile } from "@/lib/profile";
 import { Monogram } from "./Monogram";
+import { showNowSection } from "@/lib/data";
 
-const links = [
+const allLinks = [
   { href: "/#capabilities", label: "Capabilities" },
   { href: "/case-studies", label: "Case Studies" },
   { href: "/#now", label: "Now" },
   { href: "/#background", label: "Background" },
 ];
+const links = allLinks.filter((l) => showNowSection || l.href !== "/#now");
 
 export function Navbar() {
   const { open } = useContact();
