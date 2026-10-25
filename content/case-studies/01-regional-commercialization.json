@@ -1,0 +1,36 @@
+{
+  "slug": "regional-commercialization-advanced-biologics",
+  "title": "Regional Commercialization of Advanced Biologic Solutions",
+  "category": "Market Entry & Commercial Strategy",
+  "tags": ["Strategy", "Clinical Training", "Stakeholder Buy-in", "Revenue Acceleration"],
+  "year": "Illustrative",
+  "role": "Business Development & Clinical Enablement Lead",
+  "headline": "From zero regional presence to a clinician-endorsed, repeat-revenue franchise.",
+  "executiveSummary": "A premium biologic portfolio had strong clinical evidence internationally but no regional footprint, no trained users, and no distribution-ready regulatory pathway. I designed and led a phased commercialization model that sequenced regulatory readiness, key-opinion-leader validation, hands-on clinical training, and tiered account development to convert scientific credibility into recurring revenue.",
+  "challenge": [
+    "No installed base or reference sites: purchasing committees would not move without local clinical proof.",
+    "Registration and import requirements varied by market, creating long and unpredictable lead times.",
+    "Clinicians were loyal to incumbent products and sceptical of unfamiliar handling techniques.",
+    "Distributor partners lacked the technical fluency to sell or support the product."
+  ],
+  "approach": [
+    { "title": "Segment and sequence the market", "detail": "Scored institutions on clinical volume, decision-maker access, and procurement friction, then launched in a small set of high-signal accounts rather than spreading thin." },
+    { "title": "Build clinical champions first", "detail": "Recruited a small group of respected practitioners for supervised first cases, turning their outcomes into peer-led education rather than vendor-led promotion." },
+    { "title": "Structured clinical training programme", "detail": "Created a certification path: didactic sessions, hands-on workshops, proctored cases, and follow-up audits, so every new user reached competence before independent use." },
+    { "title": "Align procurement and finance stakeholders", "detail": "Prepared value dossiers translating clinical outcomes into cost-per-case and workflow arguments for hospital administrators and purchasing committees." },
+    { "title": "Enable the channel", "detail": "Equipped distributors with technical playbooks, objection handling, and a shared pipeline cadence with clear escalation paths." }
+  ],
+  "impact": [
+    { "value": "3x", "label": "Active accounts within the first year (illustrative)" },
+    { "value": "~40%", "label": "Shorter time from first meeting to first order (illustrative)" },
+    { "value": "85%+", "label": "Trained users who reordered within two quarters (illustrative)" },
+    { "value": "6", "label": "Reference centres operating as peer-training hubs (illustrative)" }
+  ],
+  "impactNarrative": "Figures are illustrative placeholders for this template; replace them with verified results before publishing. The pattern they represent: revenue followed clinician confidence, and clinician confidence followed structured training.",
+  "takeaways": [
+    "In regulated clinical markets, trust is the product. Sequence credibility before volume.",
+    "Training is a sales system. Competent users reorder; unsupported users churn.",
+    "Treat every stakeholder group (clinician, administrator, distributor) as a separate buyer with a separate value case.",
+    "Fewer, deeper accounts beat broad, shallow coverage in early market entry."
+  ]
+}
