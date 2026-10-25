@@ -7,6 +7,7 @@ import { profile } from "@/lib/profile";
 const links = [
   { href: "/#capabilities", label: "Capabilities" },
   { href: "/case-studies", label: "Case Studies" },
+  { href: "/#now", label: "Now" },
   { href: "/#background", label: "Background" },
 ];
 

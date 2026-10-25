@@ -1,0 +1,36 @@
+{
+  "slug": "ai-mri-software-national-rollout-kuwait",
+  "title": "National Rollout of AI-Based MRI Software",
+  "category": "Market Entry & Enterprise Technology",
+  "tags": ["Market Capture", "Installation & Service", "Training", "Hospital Sales"],
+  "year": "Sep 2023 – Dec 2024",
+  "role": "Sales & Service Engineer, Life Quality Medicine",
+  "headline": "100% of the Kuwait market captured, with measurable gains in scan time and image quality.",
+  "executiveSummary": "I introduced a deep-learning MRI software to every hospital and clinic in Kuwait, then handled installation, service and training myself. Government and private hospitals adopted it, and the installed sites saw faster scans and better images.",
+  "challenge": [
+    "AI-based reconstruction software was unfamiliar to radiology departments and hospital procurement.",
+    "Each hospital's MRI environment differed, so installation and service had to be technically solid.",
+    "Staff needed training before the software could be used with confidence.",
+    "A small team needed a repeatable way to onboard new colleagues and track many hospital conversations."
+  ],
+  "approach": [
+    { "title": "Cover the whole market", "detail": "Introduced the software to all hospitals and clinics in Kuwait rather than chasing a few accounts." },
+    { "title": "Install and prove it", "detail": "Completed installation in 6 government hospitals and secured a contract with a private hospital." },
+    { "title": "Train the users", "detail": "Trained 50+ hospital staff so adoption did not depend on one champion." },
+    { "title": "Document the process", "detail": "Wrote a step-by-step installation guide that cut onboarding time for new employees by 40%." },
+    { "title": "Track the pipeline", "detail": "Maintained a structured record of hospital interactions, forecasts and product insights." }
+  ],
+  "impact": [
+    { "value": "100%", "label": "Share of the Kuwait market captured" },
+    { "value": "6 + 1", "label": "Government hospital installations plus a private hospital contract" },
+    { "value": "30%", "label": "Reduction in MRI scan times" },
+    { "value": "20%", "label": "Improvement in image quality" }
+  ],
+  "impactNarrative": "Source: Resume V2.4, Life Quality Medicine role. Also 50+ hospital staff trained and a 40% cut in onboarding time.",
+  "takeaways": [
+    "Technical credibility at installation is what converts a sales conversation into a contract.",
+    "Faster scans and better images are outcomes hospitals can verify, so lead with them.",
+    "Training and documentation make adoption survive staff changes.",
+    "Covering a small national market completely can be better than partial coverage of a large one."
+  ]
+}

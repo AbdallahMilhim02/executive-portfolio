@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Hero } from "@/components/Hero";
 import { CapabilitiesMatrix } from "@/components/CapabilitiesMatrix";
 import { Timeline } from "@/components/Timeline";
+import { NowBuilding } from "@/components/NowBuilding";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/Reveal";
@@ -26,6 +27,7 @@ export default function HomePage() {
         </Link>
       </section>
       <CapabilitiesMatrix />
+      <NowBuilding />
       <Timeline />
     </>
   );
