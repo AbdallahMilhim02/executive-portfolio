@@ -2,35 +2,35 @@
   "slug": "custom-implant-commercialization-kuwait",
   "title": "Regional Commercialization of Custom Implant Solutions",
   "category": "Market Entry & Clinical Distribution",
-  "tags": ["Strategy", "Clinical Training", "Stakeholder Buy-in", "Case Management"],
+  "tags": ["Strategy", "Clinical Support", "Stakeholder Buy-in", "Case Management"],
   "year": "Jan 2025 – Jan 2026",
-  "role": "Sales & Marketing Specialist (Product Specialist), New Osler",
-  "headline": "Custom-made implants introduced across five surgical departments and supported through 15+ complex cases.",
-  "executiveSummary": "Custom-made implants were new to most surgical teams in the market. I introduced them department by department, then stayed with each case from digital planning to final prosthesis delivery, so surgeons saw a reliable process and not just a product.",
+  "role": "Sales & Marketing, New Osler (BTK, CPMH and Avinent portfolios)",
+  "headline": "Custom implants taken from first introductions to a tracked pipeline of about 20 cases across government and private hospitals in Kuwait.",
+  "executiveSummary": "Custom-made implants (subperiosteal, 3D mesh, pterygoid, zygomatic) were new to most surgical teams. I targeted departments by clinical activity, qualified each case, coordinated supplier planning, supported surgeries, and built the tracking systems that let a successor take over the whole territory.",
   "challenge": [
-    "Surgeons were unfamiliar with custom-made implants and cautious about relying on a new supply and planning workflow.",
-    "Complex CMF cases need surgeons, prosthodontists and the supplier aligned across surgical and prosthetic phases.",
-    "Operating-room success depends on exact sizing, fixation planning and full material readiness on the day.",
-    "Adoption needed clinical evidence and education, not only price and specification."
+    "Clinical: surgeons had to trust a patient-specific workflow they had not used, from imaging to planning to surgery to restoration.",
+    "Institutional: no case could proceed without clinical approval, budget authorization and institutional clearance, and government cycles ran longer than private ones.",
+    "Coordination: surgical and prosthetic phases involved different specialists, with a gap in the restoration handoff.",
+    "Operational: no central system tracked doctors, case status, stock or follow-ups."
   ],
   "approach": [
-    { "title": "Introduce across multiple specialties", "detail": "Presented solutions to OMFS, ENT, Plastic Surgery, Neurosurgery and Oculoplastic departments to find where custom implants solved real clinical problems." },
-    { "title": "Support the operating room", "detail": "Prepared surgical overviews covering screw sizing, fixation plans and implant placement guidance, and ensured every material was ready for the procedure." },
-    { "title": "Coordinate the multidisciplinary workflow", "detail": "Linked surgeons and prosthodontists so the surgical phase connected cleanly to the prosthetic phase through to final prosthesis delivery." },
-    { "title": "Own the case lifecycle", "detail": "Handled digital planning coordination, OT scheduling, inventory management, order pad development and post-operative follow-up with surgeons and patients." },
-    { "title": "Build education assets", "detail": "Developed product presentations and case galleries that supported clinical adoption and education." }
+    { "title": "Target by department activity", "detail": "Prioritised departments and clinics by surgical volume, case complexity and adoption readiness, not by institution name: OMFS, Periodontics, Prosthodontics, ENT, Plastic Surgery and Head & Neck." },
+    { "title": "Qualify and coordinate each case", "detail": "Collected imaging (DICOM/STL), submitted to the supplier for feasibility and planning, managed revisions, and tracked approval through to production." },
+    { "title": "Support the operating room", "detail": "Pre-operative review of components and screw systems, and intra-operative reference support when requested." },
+    { "title": "Connect surgery to restoration", "detail": "Worked with prosthodontists so subperiosteal and 3D mesh cases reached the restoration phase." },
+    { "title": "Build the systems", "detail": "Created order-form templates, a stock tracking system, a case status board, and a digital and hard-copy case library; then trained the successor and transferred about 25 organised archive folders." }
   ],
   "impact": [
-    { "value": "15+", "label": "Complex CMF and reconstructive surgeries supported" },
-    { "value": "5", "label": "Surgical departments introduced to custom implants" },
-    { "value": "5", "label": "Procedure types, including TMJ replacement, orthognathic and fibula free flap" },
-    { "value": "End-to-end", "label": "Planning to post-operative follow-up on every case" }
+    { "value": "~20", "label": "BTK custom implant cases handled" },
+    { "value": "3", "label": "Product portfolios managed: BTK, CPMH, Avinent" },
+    { "value": "6", "label": "Specialties engaged across government and private sectors" },
+    { "value": "25", "label": "Archive folders and tracking tools transferred in a full handover" }
   ],
-  "impactNarrative": "Source: Resume V2.4, New Osler role. Revenue figures are not stated on the CV and are not claimed here.",
+  "impactNarrative": "Source: formal handover report, New Osler, February 2026. Case progression always depended on independent clinical and financial decisions, so outcomes are reported as cases handled, not guaranteed orders.",
   "takeaways": [
-    "In surgical markets, reliable execution on the first cases earns the second department.",
-    "Own the whole case lifecycle: surgeons remember who made the operating room run smoothly.",
-    "Education assets such as case galleries turn individual results into repeatable adoption.",
-    "Each specialty is a separate buyer with its own clinical problem."
+    "In surgical markets, target by clinical activity and qualify every case before investing time.",
+    "Treat clinical approval, budget and institutional clearance as three separate gates, and track each.",
+    "The restoration handoff is where complex implant cases stall, so own it.",
+    "Systems and documentation make a territory transferable, which is how a sales role scales."
   ]
 }

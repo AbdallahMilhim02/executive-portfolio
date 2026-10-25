@@ -10,7 +10,7 @@ import { mailtoHref, profile } from "@/lib/profile";
 // Every figure comes from Resume V2.4.
 const stats = [
   { value: "100%", label: "Kuwait AI-MRI software market captured" },
-  { value: "15+", label: "Complex CMF surgeries supported" },
+  { value: "~20", label: "Custom implant cases handled" },
   { value: "50+", label: "Hospital staff trained" },
   { value: "30%", label: "Faster MRI scan times" },
 ];
