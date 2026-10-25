@@ -7,12 +7,14 @@ import { CaseStudyCard } from "@/components/CaseStudyCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/Reveal";
 import { getAllCaseStudies } from "@/lib/case-studies";
+import { getOptionalAssets } from "@/lib/assets";
 
 export default function HomePage() {
   const studies = getAllCaseStudies();
+  const { cvHref, photoSrc } = getOptionalAssets();
   return (
     <>
-      <Hero />
+      <Hero cvHref={cvHref} photoSrc={photoSrc} />
       <section className="mx-auto max-w-6xl px-5 py-20">
         <SectionHeading eyebrow="Selected work" title="Case Studies" intro="Representative engagements, structured as constraint, approach, and measurable impact." />
         <div className="grid gap-5 md:grid-cols-3">
