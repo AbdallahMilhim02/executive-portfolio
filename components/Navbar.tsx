@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useContact } from "./ContactProvider";
 import { profile } from "@/lib/profile";
@@ -14,13 +15,24 @@ const allLinks = [
 ];
 const links = allLinks.filter((l) => showNowSection || l.href !== "/#now");
 
-export function Navbar() {
+export function Navbar({ photoSrc }: { photoSrc: string | null }) {
   const { open } = useContact();
   return (
     <header className="sticky top-0 z-40 border-b border-zinc-200/70 bg-white/80 backdrop-blur dark:border-zinc-800/70 dark:bg-zinc-950/80">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-5">
         <Link href="/" className="flex items-center gap-2.5 font-serif text-lg tracking-tight">
-          <Monogram />
+          {photoSrc ? (
+            <Image
+              src={photoSrc}
+              alt=""
+              width={56}
+              height={56}
+              priority
+              className="h-7 w-7 shrink-0 rounded-full object-cover ring-1 ring-zinc-200 dark:ring-zinc-700"
+            />
+          ) : (
+            <Monogram />
+          )}
           {profile.name}
         </Link>
         <nav className="flex items-center gap-1 text-sm">

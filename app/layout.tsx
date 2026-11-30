@@ -5,6 +5,7 @@ import { ContactProvider } from "@/components/ContactProvider";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { profile } from "@/lib/profile";
+import { getOptionalAssets } from "@/lib/assets";
 
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
 const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-serif", display: "swap" });
@@ -35,11 +36,12 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const { photoSrc } = getOptionalAssets();
   return (
     <html lang="en" className={`${sans.variable} ${serif.variable}`}>
       <body className="font-sans">
         <ContactProvider>
-          <Navbar />
+          <Navbar photoSrc={photoSrc} />
           <main>{children}</main>
           <Footer />
         </ContactProvider>
