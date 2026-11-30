@@ -1,0 +1,36 @@
+{
+  "slug": "custom-implant-commercialization-kuwait",
+  "title": "Regional Commercialization of Custom Implant Solutions",
+  "category": "Market Entry & Clinical Distribution",
+  "tags": ["Strategy", "Clinical Support", "Stakeholder Buy-in", "Case Management"],
+  "year": "Jan 2025 – Jan 2026",
+  "role": "Sales & Marketing, New Osler (BTK, CPMH and Avinent portfolios)",
+  "headline": "Custom implants taken from first introductions to a tracked pipeline of about 20 cases across government and private hospitals in Kuwait.",
+  "executiveSummary": "Custom-made implants (subperiosteal, 3D mesh, pterygoid, zygomatic) were new to most surgical teams. I targeted departments by clinical activity, qualified each case, coordinated supplier planning, supported surgeries, and built the tracking systems that let a successor take over the whole territory.",
+  "challenge": [
+    "Clinical: surgeons had to trust a patient-specific workflow they had not used, from imaging to planning to surgery to restoration.",
+    "Institutional: no case could proceed without clinical approval, budget authorization and institutional clearance, and government cycles ran longer than private ones.",
+    "Coordination: surgical and prosthetic phases involved different specialists, with a gap in the restoration handoff.",
+    "Operational: no central system tracked doctors, case status, stock or follow-ups."
+  ],
+  "approach": [
+    { "title": "Target by department activity", "detail": "Prioritised departments and clinics by surgical volume, case complexity and adoption readiness, not by institution name: OMFS, Periodontics, Prosthodontics, ENT, Plastic Surgery and Head & Neck." },
+    { "title": "Qualify and coordinate each case", "detail": "Collected imaging (DICOM/STL), submitted to the supplier for feasibility and planning, managed revisions, and tracked approval through to production." },
+    { "title": "Support the operating room", "detail": "Pre-operative review of components and screw systems, and intra-operative reference support when requested." },
+    { "title": "Connect surgery to restoration", "detail": "Worked with prosthodontists so subperiosteal and 3D mesh cases reached the restoration phase." },
+    { "title": "Build the systems", "detail": "Created order-form templates, a stock tracking system, a case status board, and a digital and hard-copy case library; then trained the successor and transferred about 25 organised archive folders." }
+  ],
+  "impact": [
+    { "value": "15+", "label": "Complex CMF and reconstructive surgeries supported" },
+    { "value": "~20", "label": "BTK custom implant cases handled" },
+    { "value": "3", "label": "Product portfolios managed: BTK, CPMH, Avinent" },
+    { "value": "25", "label": "Archive folders and tracking tools transferred in a full handover" }
+  ],
+  "impactNarrative": "Source: formal handover report, New Osler, February 2026. Case progression always depended on independent clinical and financial decisions, so outcomes are reported as cases handled, not guaranteed orders.",
+  "takeaways": [
+    "In surgical markets, target by clinical activity and qualify every case before investing time.",
+    "Treat clinical approval, budget and institutional clearance as three separate gates, and track each.",
+    "The restoration handoff is where complex implant cases stall, so own it.",
+    "Systems and documentation make a territory transferable, which is how a sales role scales."
+  ]
+}
